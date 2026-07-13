@@ -1,0 +1,88 @@
+import random
+
+
+print('Little Sign Up Thingy')
+name = str(input('Enter Your Name: '))
+age = str(input('Enter Your Age: '))
+
+print('Hello ' + name + '. You are ' + age + ' years old')
+
+#under 10
+if float(age) < 10:
+    print('You are too young')
+    
+
+    #between 10 and 13
+    
+if float(age) >=10 and float(age) < 13:
+    print('Eh, your getting there')
+    
+    correct = random.randint(1,3)
+    print(str(correct))
+    guess = float(input('Guess a number between 1 and 3 I guess: '))
+    if guess == correct:
+        print('Not too shabby')
+    else:
+        print('Lol')
+    
+
+
+#over 13
+else:
+    print('You may proceed')
+    def people():
+        person1 = input(('Name A Person: '))
+        person2 = input(('Name A Person: '))
+        person3 = input(('Name A Person: '))
+        
+        people_list = [person1, person2, person3]
+        last_person = people_list[-1]
+        print('How dare you put ' + last_person + ' last!')
+    people()
+    
+    #asking the user if they want to do the game
+    game_or_not = input('Do you wanna do a war game? (y/n): ').lower()
+    
+    #wants to do the game
+    if game_or_not == 'y':
+        print('Nice!')
+        
+        
+        
+        
+        def game():
+            troops = int(input('How Many Troops Do You Want (1 - 100): '))
+            if troops >= 1 and troops <=100:
+                print('You want ' + str(troops) + ' troops?')
+                enemy_troops = random.randint(1,100)
+                print('The enemy has ' + str(enemy_troops) + ' troops')
+                battle = input(str('Do you want to start the battle (y/n): ')).lower()
+                if battle == 'y':
+                    if troops > enemy_troops:
+                        print('You Win!')
+                        def victory():
+                            print("You still have " + str(troops - enemy_troops) + ' left General ' + name+ '.')
+                            reattack = input('Do you want to do more? (y/n): ').lower()
+                            if reattack == 'y':
+                                print('Lets GO!')
+                            
+                            else:
+                                print('I Guess 1 battle was good enough')
+                        
+                        victory()
+                    else:
+                        print('You lose')
+                
+                else:
+                    print('Sigh')
+            
+            #too many or few troops
+            else:
+                print('ERROR, Too many or few troops')
+            
+        game()
+        
+        
+    #doesn't wanna do the game   
+    else:
+        print('aww')
