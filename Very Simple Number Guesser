@@ -1,0 +1,104 @@
+import random
+print("Game")
+
+#level picker
+level = int(input('Pick a Level 0-4: '))
+
+
+correct0 = random.randint(1,5)
+def guess0():
+    guess = float(input('Guess a Number Between 1 and 5: '))
+    if guess == correct0:
+        return print('You win!')
+        
+    elif guess > correct0:
+        print('Too High')
+        
+    else:
+        print('Too low')
+        
+        
+
+correct1 = random.randint(1,10)
+def guess1():
+    guess = float(input('Guess a Number Between 1 and 10: '))
+    if guess == correct0:
+        return print('You win!')
+        
+    elif guess > correct1:
+        print('Too High')
+        
+    else:
+        print('Too low')
+        
+        
+        
+
+correct2 = random.randint(1,20)
+def guess2():
+    guess = float(input('Guess a Number Between 1 and 20: '))
+    if guess == correct2:
+        return print('You win!')
+        
+    elif guess > correct2:
+        print('Too High')
+        
+    else:
+        print('Too low')
+        
+        
+
+correct3 = random.randint(1,50)
+def guess3():
+    guess = float(input('Guess a Number Between 1 and 50: '))
+    if guess == correct3:
+        return print('You win!')
+        
+    elif guess > correct3:
+        print('Too High')
+        
+    else:
+        print('Too low')
+        
+        
+        
+correct4 = random.randint(1,100)
+def guess4():
+    guess = float(input('Guess a Number Between 1 and 100: '))
+    if guess == correct4:
+        return print('You win!')
+        
+    elif guess > correct4:
+        print('Too High')
+        
+    else:
+        print('Too low')
+    
+    
+    
+    
+if level == 0:
+    guess0()
+    guess0()
+    guess0()
+
+if level == 1:
+    guess1()
+    guess1()
+    guess1()
+    
+if level == 2:
+    guess2()
+    guess2()
+    guess2()
+    
+if level == 3:
+    guess3()
+    guess3()
+    guess3()
+    
+if level == 4:
+    guess4()
+    guess4()
+    guess4()
+    print('The answer was' + str(correct4))
